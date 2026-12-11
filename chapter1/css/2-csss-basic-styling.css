@@ -57,3 +57,7 @@ button:hover {
     background-color: orange;
     cursor: pointer;
 }
+
+h2 + p + p {
+    border: 2px solid purple;
+}
