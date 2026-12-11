@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="el">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestName</title>
+</head>
+
+<body>
+    <h1>Βιογραφικό Φοιτητή</h1>
+    <!-- Add John Lennon photo -->
+    <img src="../Images/lennon.jpg" alt="John Lennon Photo" width="100">
+
+    <h2>Προσωπικά Στοιχεία</h2>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis unde porro neque natus ipsam ab pariatur eaque voluptatem nihil laboriosam provident hic, totam blanditiis ullam cupiditate exercitationem! Totam, minima numquam!</p>
+    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos repellat aspernatur consequatur porro vero! Ab aspernatur excepturi laboriosam facere consequuntur, eos dolores necessitatibus in eum voluptates veritatis ratione iure blanditiis.</p>
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt minima ex amet nulla nobis commodi delectus vel in repellat natus modi explicabo, fuga dolorum earum provident sapiente iusto! Exercitationem, nobis?<br><br>thanasis<br> thanasis
+        <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sapiente, nisi nulla? Quas impedit aperiam inventore esse sunt unde nemo aut, qui, suscipit, dolorum doloribus molestias facere. Tempore, atque eos. Quasi.
+            <p>
+            <a href="https://aueb.gr/" target="_blank">AUEB Coding Factory</a>
+            </p>thanasis
+        </p>
+    </p>
+
+    <!-- Σύνδεσμοι -->
+    <h2>Χρήσιμοι Σύνδεσμοι</h2>
+    <ul>
+        <li>
+            <a href="https://www.google.com" target="_blank">Google</a>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repudiandae laborum in aut. Nesciunt quasi illo quisquam sunt magnam culpa dolores saepe dolore quo voluptatum totam ipsa enim, dolorem sed ex?</p>
+        </li>
+        <li>AUEB</li>
+    </ul>
+
+    <!-- Lessons -->
+    <h2>Δεξιότητες</h2>
+     <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Javascript</li>
+     </ul>
+
+     <h2>Αγαπημένα Μαθήματα</h2>
+     <ol>
+        <li>Προγραμματισμός</li>
+        <li>Βάσεις Δεδομένων</li>
+        <li>Web Design</li>
+     </ol>
+     <table border="1">
+        <thead>
+            <tr>
+                <th>Μάθημα</th>
+                <th>Εξάμηνο</th>
+                <th>Βαθμός</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>HTML</td>
+                <td>1</td>
+                <td>9</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>2</td>
+                <td>7</td>
+            </tr>
+            <tr>
+                <td>Javascript</td>
+                <td>3</td>
+                <td>8</td>
+            </tr>
+        </tbody>
+     </table>
+     <!-- Φόρμες -->
+      <h2>Φόρμα Επικοινωνίας</h2>
+      <form>
+
+        <fieldset>
+            <legend>Προσωπικά Στοιχεία</legend>
+
+            <label for="fldFullname">Ονοματεπώνυμο:</label>        
+            <input type="text" id="fldFullname" placeholder="Type your fullname" name="fullname">
+
+            <br><br>
+
+            <label for="fldEmail">Email:</label>
+            <input type="email" id="fldEmail" placeholder="Type your email adress" name="email">
+
+            <br><br>
+
+            <label for="fldPassword">Password:</label>
+            <input type="password" id="fldPassword" placeholder="Password" name="password">
+
+            <br><br>
+
+            <label for="fkdAge">Ηλικία:</label>
+            <input type="number" id="fldAge" min="18" max="100" name="age">
+
+            <br><br>
+            <label for="flddBirthday">Ημερ. Γέννησης:</label>
+            <input type="date" id="fldBirthday" name="birthday">
+        </fieldset>
+
+        <fieldset>
+            <legend>Πρόσθετες Πληροφορίες</legend>
+
+            <p>Sex:</p>
+            <input type="radio" id="fldMale" name="gender" value="male">
+            <label for="fldMale">Άνδρας</label>
+
+            <br>   
+            <input type="radio" id="fldFemale" name="gender" value="female">
+            <label for="fldFemale">Γυναίκα</label>
+
+            <br><br>
+            <label for="fldCity">Πόλη:</label>
+            <br>
+            <select name="city" id="fldCity">
+                <option value="">Επιλέξτε πόλη</option>
+                <option value="athens">Αθήνα</option>
+                <option value="thessaloniki">Θεσσαλονίκη</option>
+            </select>
+
+            <br><br>
+            <p>Γλώσσες Προγραμματισμού</p>
+
+            <input type="checkbox" id="fldHtml" name="skills-html" value="html">
+            <label for="fldHtml">HTML</label>
+            
+            <br>
+            <input type="checkbox" id="fldCss" name="skills-css" value="css">
+            <label for="fldCss">CSS</label>
+
+            <br>
+            <input type="checkbox" id="fldJavascript" name="skills-javascript" value="Javascript">
+            <label for="fldJavascript">Javascript</label>
+
+            <br><br>
+            <label for="fldComments">Σχόλια:</label>
+            <br>
+            <textarea name="comments" id="fldComments" placeholder="write your comments" rows="5" cols="40"></textarea>
+
+        </fieldset>
+
+        <br><br>
+        <!-- <input type="submit" value="Υποβολή">
+        <input type="reset" value="Επαναφορά"> -->
+
+        <button type="submit">Υποβολή</button>
+        <button type="reset">Επαναφορά</button>
+      </form>
+
+</body>
+</html>
